@@ -1,0 +1,64 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Alula",
+        "description": "Sign in with your Alula Security app credentials. A 4-digit panel code is used for arming and checked on disarm.",
+        "data": {
+          "username": "Alula username (email)",
+          "password": "Alula password",
+          "code": "4-digit panel user code (optional)",
+          "device_name": "Device name"
+        }
+      },
+      "panel": {
+        "title": "Select alarm panel",
+        "description": "Choose which Alula alarm panel to add to Home Assistant.",
+        "data": {
+          "device_id": "Panel"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Re-authenticate Alula",
+        "description": "Your Alula credentials were rejected. Enter your updated login details.",
+        "data": {
+          "username": "Alula username (email)",
+          "password": "Alula password"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not reach the Alula cloud API.",
+      "invalid_auth": "Invalid Alula username or password.",
+      "invalid_pin": "Panel code must be a 4-digit number.",
+      "no_panels": "No alarm panels were found on this Alula account.",
+      "unknown": "Unexpected error."
+    },
+    "abort": {
+      "already_configured": "This alarm panel is already configured.",
+      "reauth_successful": "Re-authentication succeeded."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Alula BAT-Connect options",
+        "description": "Configure the panel user code, fallback poll interval, arming level overrides, and open-zone prompt settings.",
+        "data": {
+          "code": "4-digit panel user code",
+          "poll_interval": "Fallback poll interval (seconds)",
+          "level_home": "Arm Home / Stay level override (0 = auto)",
+          "level_away": "Arm Away level override (0 = auto)",
+          "level_night": "Arm Night level override (0 = auto)",
+          "stay_instant": "Arm Home / Stay with no entry delay",
+          "night_instant": "Map Arm Night to Stay with no entry delay",
+          "prompt_timeout": "Open-zone arm prompt timeout (seconds)",
+          "notify_services": "Mobile app notify services (comma-separated, optional)"
+        }
+      }
+    },
+    "error": {
+      "invalid_pin": "Panel code must be a 4-digit number."
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "domain": "alula",
+  "name": "Alula BAT-Connect",
+  "codeowners": ["@jb9485"],
+  "config_flow": true,
+  "documentation": "https://github.com/jb9485/ha-alula",
+  "iot_class": "cloud_push",
+  "issue_tracker": "https://github.com/jb9485/ha-alula/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
