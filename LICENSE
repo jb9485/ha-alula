@@ -19,9 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
------------------------------------------------------------------------------
-This project vendors and adapts the Alula cloud client originally published as
-sam3gp8/cove-alula-homeassistant (MIT License, Copyright (c) 2026 the
-contributors). See alula/PROTOCOL.md for the reverse-engineering notes that
-document the same API the Alula Security mobile app uses.
