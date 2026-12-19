@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1
+
+- Add high-resolution HACS / Home Assistant brand assets (`icon.png` 256×256, `icon@2x.png` 512×512, `logo.png` 256×256).
+- Move third-party attribution to `NOTICE` so GitHub cleanly detects the `MIT` license.
+
 ## 1.0.0
 
 - Initial HACS custom integration rebuilt from `jb9485/ha-alula-addon` v0.3.2.
